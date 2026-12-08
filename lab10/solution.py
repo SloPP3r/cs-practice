@@ -6,12 +6,12 @@ def make_table(rows, columns):
 
 def rectangle(matrix, row_start, row_stop, column_start, column_stop):
     mt = np.array(matrix)
-    result = mt[row_start:row_stop, column_start:column:stop]
+    result = mt[row_start:row_stop, column_start:column_stop]
     return result.tolist()
 
 def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, value):
     mt = np.array(matrix)
-    mt[row_start:row_stop, column_start:column:stop] = value
+    mt[row_start:row_stop, column_start:column_stop] = value
     return mt.tolist()
 
 def matrix_vector_product(matrix, vector):
