@@ -1,3 +1,5 @@
+import numpy as np
+
 def make_table(rows, columns):
     res = np.arange(rows * columns).reshape(rows, columns)
     return res.tolist()
